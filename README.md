@@ -2,7 +2,7 @@
   
 # Hi there, I'm Rubin 👋
 
-### Robotics Engineer | Embedded Software Engineer
+### Robotics and Embedded Software Engineer
 
 [![Email](https://img.shields.io/badge/Email-red?style=flat-square&logo=gmail&logoColor=white)](mailto:rubinkhadka84@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rubin-khadka)
