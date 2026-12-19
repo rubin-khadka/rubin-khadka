@@ -9,7 +9,7 @@
 
 </div>
 
-I'm an Embedded Software and Robotics engineer passionate about embedded software development and robotics. I enjoy building projects that bridge hardware and software, from microcontroller firmware to robot navigation.
+I'm a Robotics and Embedded Software engineer passionate about embedded software development and robotics. I enjoy building projects that bridge hardware and software, from microcontroller firmware to robot navigation and manipulation.
 
 ## 🛠️ Skills
 
