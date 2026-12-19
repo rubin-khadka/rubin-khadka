@@ -11,18 +11,12 @@
 
 I'm an Embedded Software and Robotics engineer passionate about embedded software development and robotics. I enjoy building projects that bridge hardware and software, from microcontroller firmware to robot navigation. My work spans **embedded systems** (STM32, AVR, PIC, ESP32), **single-board computers** (Raspberry Pi, NVIDIA Jetson Orin), and **robotics software** (ROS2, OpenCV, Nav2).
 
-## 🔭 Current Focus
-
-- Deepening my knowledge of **FreeRTOS** and real-time systems
-- Building more embedded and robotics projects
-- Developing real-time perception systems for climbing robots at **Italian Institute of Technology (IIT)**
-
 ## 🛠️ Skills
 
 | Category | Technologies |
 |----------|-------------|
 | **Languages** | C, Python, C++ |
-| **Microcontrollers** | STM32, AVR, dsPIC, ESP32 |
+| **Microcontrollers** | STM32, AVR, dsPIC, ESP32, Renesas |
 | **SBCs** | Raspberry Pi, NVIDIA Jetson Orin |
 | **RTOS/OS** | FreeRTOS, Bare-Metal, Embedded Linux, Linux/Ubuntu |
 | **Protocols** | SPI, I2C, UART, CAN, Ethernet, MQTT, TCP/IP |
