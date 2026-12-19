@@ -9,7 +9,7 @@
 
 </div>
 
-I'm an Embedded Software and Robotics engineer passionate about embedded software development and robotics. I enjoy building projects that bridge hardware and software, from microcontroller firmware to robot navigation. My work spans **embedded systems** (STM32, AVR, PIC, ESP32), **single-board computers** (Raspberry Pi, NVIDIA Jetson Orin), and **robotics software** (ROS2, OpenCV, Nav2).
+I'm an Embedded Software and Robotics engineer passionate about embedded software development and robotics. I enjoy building projects that bridge hardware and software, from microcontroller firmware to robot navigation.
 
 ## 🛠️ Skills
 
